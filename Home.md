@@ -21,6 +21,7 @@ check: NAME_LORE
 #- EXACT
 items_per_page: 10
 import_mode: false
+ignore_rpgitem: true
 ```
 
 This configuration file indicates:
@@ -30,6 +31,7 @@ This configuration file indicates:
 * Item detection based on name and lore.
 * When listing items, limited to 10 items every page. Set to `0` or negative value to disable pagination.
 * `import_mode` matches every item that player used with records in database, once exact item detected, the item will be updated with corresponding key so it will be tracked in future.
+* Ignore RPGItem as this plugin can track items by itself.
 
 # Database
 
@@ -54,6 +56,7 @@ Command | Permission Node | Comment
 `/tr list [page\|optional]` | `tr.list` | List items on records, only with id and name. Use tooltip to show item details when mouse hover.
 `/tr search [n:value] [l:value] [e:value]` | `tr.search` | Full text search in name, lore and enchant, at least one argument is required to perform search. Checkout HEH's market search for more details.
 `/tr update [id]` | `tr.update` | Update specified item with new item in main hand. This creates a row of item data, and set origin item `updateid` to new item id. Once item with valid `updateid` detected, this item will be updated to new item, follow the rules defined in config file.
+`/tr merge [id_1] [id_2]` | `tr.merge` | Merge item with `id_1` and `id_2` as one item (`id_2`) while keep every single item unchanged - only treat all these items as `id_2`.
 `/tr destroy [id]` | `tr.destroy` | Set item `active` value to `false`. Item detected with `active` to be `false`, this item will be removed.
 `/tr reload` | `tr.reload` | Reload configuration.
 
