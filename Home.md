@@ -52,7 +52,7 @@ All commands permissions defaults to `op`.
 Command | Permission Node | Comment
 --- | --- | ---
 `/tr create` | `tr.create` | Creates an item record for the item in main hand.
-`/tr import` | `tr.import` | Import a chest of items (right click a chest after executed command), automatically skip existing items in database.
+`/tr import` | `tr.import` | Import a chest of items (right click a chest after executed command), automatically skip existing items in database. Require `import_mode` to `false`.
 `/tr give [id] [player\|optional] [amount\|optional]` | `tr.give` | Give `amount` of specified item to `player`. `player` defaults to executor, `amount` defaults to `1`.
 `/tr list [page\|optional]` | `tr.list` | List items on records, only with id and name. Use tooltip to show item details when mouse hover.
 `/tr search [n:value] [l:value] [e:value]` | `tr.search` | Full text search in name, lore and enchant, at least one argument is required to perform search. Checkout HEH's market search for more details.
