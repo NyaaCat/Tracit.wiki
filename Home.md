@@ -59,4 +59,4 @@ Command | Permission Node | Comment
 
 # Other
 
-When every new record created, update the item in executor's hand with generated key added to name or lore, ensure this item can be directly tracked by plugin.
+When every new record created, update the item in executor's hand with generated key added to name, lore or NBT tag, ensure this item can be directly tracked by plugin.
