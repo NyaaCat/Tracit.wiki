@@ -51,7 +51,7 @@ Command | Permission Node | Comment
 --- | --- | ---
 `/tr create` | `tr.create` | Creates an item record for the item in main hand.
 `/tr give [id] [player\|optional] [amount\|optional]` | `tr.give` | Give `amount` of specified item to `player`. `player` defaults to executor, `amount` defaults to `1`.
-`/tr list [page|optional]` | `tr.list` | List items on records, only with id and name.
+`/tr list [page\|optional]` | `tr.list` | List items on records, only with id and name.
 `/tr update [id]` | `tr.update` | Update specified item with new item in main hand. This creates a row of item data, and set origin item `updateid` to new item id. Once item with valid `updateid` detected, this item will be updated to new item, follow the rules defined in config file.
 `/tr destroy [id]` | `tr.destroy` | Set item `active` value to `false`. Item detected with `active` to be `false`, this item will be removed.
 `/tr reload` | `tr.reload` | Reload configuration.
